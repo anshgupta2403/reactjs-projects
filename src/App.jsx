@@ -12,6 +12,7 @@ import menus from './components/tree-view/data.js'
 import QRCodeGenerator from './components/qr-code-generator/index.jsx'
 import LightDarkMode from './components/light-dark-mode/index.jsx'
 import ScrollIndicator from './components/scroll-indicator/index.jsx'
+import TabTest from './components/custom-tabs/tab-test.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,7 +20,7 @@ function App() {
   return (
     <>
       <div>
-        <ScrollIndicator url={'https://dummyjson.com/products?limit=100'}/>
+        <TabTest />
       </div>
     </>
   )
