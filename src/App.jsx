@@ -7,6 +7,8 @@ import RandomColor from './components/random-color'
 import StarRating from './components/star-rating'
 import ImageSlider from './components/image-slider'
 import LoadMoreData from './components/load-more-data'
+import TreeView from './components/tree-view'
+import menus from './components/tree-view/data.js'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -14,7 +16,7 @@ function App() {
   return (
     <>
       <div>
-        <LoadMoreData />
+        <TreeView menus={menus}/>
       </div>
     </>
   )
