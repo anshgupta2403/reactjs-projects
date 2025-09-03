@@ -16,6 +16,7 @@ import TabTest from './components/custom-tabs/tab-test.jsx'
 import ModalTest from './components/custom-modal-popup/model-test.jsx'
 import GithubProfileFinder from './components/github-profile-finder/index.jsx'
 import SearchAutoComplete from './components/search-autocomplete-with-api/index.jsx'
+import TicTacToe from './components/tic-tac-toe/index.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -23,7 +24,7 @@ function App() {
   return (
     <>
       <div>
-        <SearchAutoComplete />
+        <TicTacToe />
       </div>
     </>
   )
