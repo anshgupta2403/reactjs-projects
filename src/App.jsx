@@ -17,14 +17,17 @@ import ModalTest from './components/custom-modal-popup/model-test.jsx'
 import GithubProfileFinder from './components/github-profile-finder/index.jsx'
 import SearchAutoComplete from './components/search-autocomplete-with-api/index.jsx'
 import TicTacToe from './components/tic-tac-toe/index.jsx'
-
+import FeatureFlagGlobalState from './components/feature-flag/context/index.jsx'
+import FeatureFlags from './components/feature-flag/index.jsx'
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
       <div>
-        <TicTacToe />
+        <FeatureFlagGlobalState>
+          <FeatureFlags />
+        </FeatureFlagGlobalState>
       </div>
     </>
   )
