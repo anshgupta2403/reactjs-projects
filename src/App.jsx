@@ -13,6 +13,7 @@ import QRCodeGenerator from './components/qr-code-generator/index.jsx'
 import LightDarkMode from './components/light-dark-mode/index.jsx'
 import ScrollIndicator from './components/scroll-indicator/index.jsx'
 import TabTest from './components/custom-tabs/tab-test.jsx'
+import ModalTest from './components/custom-modal-popup/model-test.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,7 +21,7 @@ function App() {
   return (
     <>
       <div>
-        <TabTest />
+        <ModalTest />
       </div>
     </>
   )
