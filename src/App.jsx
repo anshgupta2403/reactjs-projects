@@ -15,6 +15,7 @@ import ScrollIndicator from './components/scroll-indicator/index.jsx'
 import TabTest from './components/custom-tabs/tab-test.jsx'
 import ModalTest from './components/custom-modal-popup/model-test.jsx'
 import GithubProfileFinder from './components/github-profile-finder/index.jsx'
+import SearchAutoComplete from './components/search-autocomplete-with-api/index.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -22,7 +23,7 @@ function App() {
   return (
     <>
       <div>
-        <GithubProfileFinder />
+        <SearchAutoComplete />
       </div>
     </>
   )
