@@ -19,15 +19,15 @@ import SearchAutoComplete from './components/search-autocomplete-with-api/index.
 import TicTacToe from './components/tic-tac-toe/index.jsx'
 import FeatureFlagGlobalState from './components/feature-flag/context/index.jsx'
 import FeatureFlags from './components/feature-flag/index.jsx'
+import UseFetchHookTest from './components/use-fetch/test.jsx'
+
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
       <div>
-        <FeatureFlagGlobalState>
-          <FeatureFlags />
-        </FeatureFlagGlobalState>
+        <UseFetchHookTest />
       </div>
     </>
   )
