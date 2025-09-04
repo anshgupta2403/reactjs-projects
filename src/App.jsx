@@ -21,6 +21,7 @@ import FeatureFlagGlobalState from './components/feature-flag/context/index.jsx'
 import FeatureFlags from './components/feature-flag/index.jsx'
 import UseFetchHookTest from './components/use-fetch/test.jsx'
 import UseOnClickOutsideTest from './components/use-outside-click/test.jsx'
+import UseWindowResizeTest from './components/use-window-resize/test.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -28,7 +29,7 @@ function App() {
   return (
     <>
       <div>
-        <UseOnClickOutsideTest />
+        <UseWindowResizeTest />
       </div>
     </>
   )
