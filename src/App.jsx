@@ -31,7 +31,27 @@ function App() {
   return (
     <>
       <div>
-        <ScrollToSection />
+        {/* <Accordion /> */}
+        {/* <RandomColor /> */}
+        {/* <StarRating /> */}
+        {/* <ImageSlider /> */}
+        {/* <LoadMoreData /> */}
+        {/* <TreeView /> */}
+        {/* <QRCodeGenerator /> */}
+        {/* <LightDarkMode /> */}
+        {/* <ScrollIndicator /> */}
+        {/* <TabTest /> */}
+        {/* <ModalTest /> */}
+        {/* <GithubProfileFinder /> */}
+        {/* <SearchAutoComplete /> */}
+        {/* <TicTacToe /> */}
+        {/* <FeatureFlagGlobalState /> */}
+        {/* <FeatureFlags /> */}
+        {/* <UseFetchHookTest /> */}
+        {/* <UseOnClickOutsideTest /> */}
+        {/* <UseWindowResizeTest /> */}
+        {/* <ScrollToTopAndBottom /> */}
+        {/* <ScrollToSection /> */}
       </div>
     </>
   )
